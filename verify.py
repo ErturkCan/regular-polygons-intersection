@@ -1,7 +1,7 @@
 """
 verify.py
 =========
-Checks every formula in the paper
+Checks selected formulas and configurations from the paper
 "The Maximum Number of Intersection Points of Overlapping Regular Polygons"
 against a direct geometric computation.
 
@@ -178,6 +178,8 @@ def main():
     print("=" * 60)
     print("Verifying the regular-polygon intersection formulas")
     print("=" * 60)
+    if bounded_regions([regular_polygon(3)]) is None:
+        print("Shapely unavailable: bounded-region checks are skipped.")
     a = check_single_type()
     b = check_two_polygons()
     c = check_mixed()
@@ -185,6 +187,8 @@ def main():
     print("OVERALL:", "ALL CHECKS PASSED" if (a and b and c) else "SOME CHECKS FAILED")
     print("=" * 60)
 
+    return 0 if (a and b and c) else 1
+
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
