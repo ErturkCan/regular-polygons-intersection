@@ -2,6 +2,8 @@
 
 How many distinct crossing points can overlapping regular polygons produce? This repository contains my [paper](paper.pdf), figures and a Python script that checks a set of configurations numerically.
 
+The project placed 3rd in Mathematics & Computer Science at MOSTRATEC (Novo Hamburgo, Brazil, September 2024), among 200 finalist projects from 23 countries.
+
 <img src="figures/demo.svg" width="440" alt="Three regular pentagons with 30 computed crossing points" />
 
 This example uses `regular_polygon` (rotations 0, 0.31 and 0.68 radians) and `crossing_points` from `verify.py`. Run `python demo.py` to regenerate the diagram and its coordinates in `figures/demo.json`. It illustrates one checked configuration.
